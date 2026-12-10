@@ -58,7 +58,10 @@ target_compile_definitions(game_logic PUBLIC
 )
 
 # Test executable
-add_executable(project_tests tests/project_tests.cpp)
+add_executable(project_tests 
+    tests/node_tests.cpp
+    tests/edge_tests.cpp
+    )
 
 target_link_libraries(project_tests PRIVATE
     game_logic

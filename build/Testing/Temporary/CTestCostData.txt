@@ -1,2 +1,11 @@
 Player.VisitAllStates 1 0.432055
+Player.AerialNode 2 0.407777
+Player.GroundedNode 2 0.438792
+Player.CrouchingNode 1 0.371832
+Player.SlidingNode 1 0.457896
+NodeCoverage.AerialNode 2 0.389857
+NodeCoverage.CrouchingNode 2 0.382048
+NodeCoverage.GroundedNode 2 0.368926
+NodeCoverage.SlidingNode 2 0.357335
+EdgeCoverage.GroundedToAerial 1 0.409502
 ---

@@ -1196,29 +1196,53 @@ Project/game.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\game_logic.dir\build.make CMakeFiles/game_logic.dir/Project/game.cpp.s
 .PHONY : Project/game.cpp.s
 
-tests/project_tests.obj: tests/project_tests.cpp.obj
-.PHONY : tests/project_tests.obj
+tests/edge_tests.obj: tests/edge_tests.cpp.obj
+.PHONY : tests/edge_tests.obj
 
 # target to build an object file
-tests/project_tests.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/project_tests.cpp.obj
-.PHONY : tests/project_tests.cpp.obj
+tests/edge_tests.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/edge_tests.cpp.obj
+.PHONY : tests/edge_tests.cpp.obj
 
-tests/project_tests.i: tests/project_tests.cpp.i
-.PHONY : tests/project_tests.i
+tests/edge_tests.i: tests/edge_tests.cpp.i
+.PHONY : tests/edge_tests.i
 
 # target to preprocess a source file
-tests/project_tests.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/project_tests.cpp.i
-.PHONY : tests/project_tests.cpp.i
+tests/edge_tests.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/edge_tests.cpp.i
+.PHONY : tests/edge_tests.cpp.i
 
-tests/project_tests.s: tests/project_tests.cpp.s
-.PHONY : tests/project_tests.s
+tests/edge_tests.s: tests/edge_tests.cpp.s
+.PHONY : tests/edge_tests.s
 
 # target to generate assembly for a file
-tests/project_tests.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/project_tests.cpp.s
-.PHONY : tests/project_tests.cpp.s
+tests/edge_tests.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/edge_tests.cpp.s
+.PHONY : tests/edge_tests.cpp.s
+
+tests/node_tests.obj: tests/node_tests.cpp.obj
+.PHONY : tests/node_tests.obj
+
+# target to build an object file
+tests/node_tests.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/node_tests.cpp.obj
+.PHONY : tests/node_tests.cpp.obj
+
+tests/node_tests.i: tests/node_tests.cpp.i
+.PHONY : tests/node_tests.i
+
+# target to preprocess a source file
+tests/node_tests.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/node_tests.cpp.i
+.PHONY : tests/node_tests.cpp.i
+
+tests/node_tests.s: tests/node_tests.cpp.s
+.PHONY : tests/node_tests.s
+
+# target to generate assembly for a file
+tests/node_tests.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/node_tests.cpp.s
+.PHONY : tests/node_tests.cpp.s
 
 # Help Target
 help:
@@ -1355,9 +1379,12 @@ help:
 	@echo ... Project/game.obj
 	@echo ... Project/game.i
 	@echo ... Project/game.s
-	@echo ... tests/project_tests.obj
-	@echo ... tests/project_tests.i
-	@echo ... tests/project_tests.s
+	@echo ... tests/edge_tests.obj
+	@echo ... tests/edge_tests.i
+	@echo ... tests/edge_tests.s
+	@echo ... tests/node_tests.obj
+	@echo ... tests/node_tests.i
+	@echo ... tests/node_tests.s
 .PHONY : help
 
 
