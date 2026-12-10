@@ -39,9 +39,9 @@ void SlidingState::Update()
 
     float deltaTime = GetFrameTime();
     // Flattened so you dont go in the direction you're facing
-    float yaw = p.camera->GetYaw();
-    Vector3 flatForward = { sinf(yaw), 0.0f, cosf(yaw) };
-    Vector3 right = { cosf(yaw), 0.0f, -sinf(yaw) };
+    //float yaw = p.camera->GetYaw();
+    //Vector3 flatForward = { sinf(yaw), 0.0f, cosf(yaw) };
+    //Vector3 right = { cosf(yaw), 0.0f, -sinf(yaw) };
 
     // Make speed not based off FPS
     float speed = (p.moveSpeed * p.SLIDING_MOVEMENT_STRENGTH) * deltaTime;
@@ -103,6 +103,6 @@ void SlidingState::OnEnterState()
     p.height = p.SLIDING_HEIGHT;
     p.collider.Setup(p.height, p.radius);
 
-    p.camera->SetHeight(p.height);
-    p.camera->UpdatePos();
+    //p.camera->SetHeight(p.height);
+    //p.camera->UpdatePos();
 }
