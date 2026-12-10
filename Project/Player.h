@@ -74,7 +74,7 @@ public:
 	std::shared_ptr<SlidingState> slidingState;
 	std::shared_ptr<CrouchingState> crouchingState;
 
-private:
+// private:
 	bool InBounds();
 	void Respawn();
 	void DrawDeathScreen();

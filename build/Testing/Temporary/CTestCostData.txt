@@ -42,4 +42,5 @@ Basic_EdgeCoverage.SlidingToAerial 1 0.349061
 Basic_EdgeCoverage.SlidingToCrouching 1 0.447434
 Basic_EdgeCoverage.SlidingToGrounded 1 0.376713
 NodeCoverage.AllNodes 1 0.410369
+Compact_EdgeCoverage.AllEdges 1 0.409326
 ---

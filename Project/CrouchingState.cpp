@@ -4,19 +4,19 @@ CrouchingState::CrouchingState(Player& t_player) : PlayerState(t_player)
 {
 }
 
-void CrouchingState::Update()
+bool CrouchingState::CheckForExit()
 {
     // Released crouch key
     if (IsKeyReleased(KEY_LEFT_SHIFT))
     {
         p.SwapState(p.groundedState);
-        return;
+        return true;
     }
     // If not on a walkable slope then make player slide
     if (!p.OnWalkableSlope())
     {
         p.SwapState(p.slidingState);
-        return;
+        return true;
     }
 
     if (!p.isGrounded)
@@ -29,8 +29,16 @@ void CrouchingState::Update()
     {
         p.isGrounded = false;
         p.SwapState(p.aerialState);
-        return;
+        return true;
     }
+
+    return false;
+}
+
+void CrouchingState::Update()
+{
+    if (CheckForExit())
+        return;
 
     float deltaTime = GetFrameTime();
     // Flattened so you dont go in the direction you're facing

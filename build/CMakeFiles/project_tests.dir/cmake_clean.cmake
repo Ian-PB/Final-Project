@@ -1,6 +1,8 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/project_tests.dir/tests/edge_tests.cpp.obj"
-  "CMakeFiles/project_tests.dir/tests/edge_tests.cpp.obj.d"
+  "CMakeFiles/project_tests.dir/tests/basic_edge_tests.cpp.obj"
+  "CMakeFiles/project_tests.dir/tests/basic_edge_tests.cpp.obj.d"
+  "CMakeFiles/project_tests.dir/tests/compact_edge_tests.cpp.obj"
+  "CMakeFiles/project_tests.dir/tests/compact_edge_tests.cpp.obj.d"
   "CMakeFiles/project_tests.dir/tests/node_tests.cpp.obj"
   "CMakeFiles/project_tests.dir/tests/node_tests.cpp.obj.d"
   "libproject_tests.dll.a"

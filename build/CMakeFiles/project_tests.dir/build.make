@@ -86,31 +86,48 @@ CMakeFiles/project_tests.dir/tests/node_tests.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/project_tests.dir/tests/node_tests.cpp.s"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Ian\Desktop\CollegeWork\Final-Project\tests\node_tests.cpp -o CMakeFiles\project_tests.dir\tests\node_tests.cpp.s
 
-CMakeFiles/project_tests.dir/tests/edge_tests.cpp.obj: CMakeFiles/project_tests.dir/flags.make
-CMakeFiles/project_tests.dir/tests/edge_tests.cpp.obj: CMakeFiles/project_tests.dir/includes_CXX.rsp
-CMakeFiles/project_tests.dir/tests/edge_tests.cpp.obj: C:/Users/Ian/Desktop/CollegeWork/Final-Project/tests/edge_tests.cpp
-CMakeFiles/project_tests.dir/tests/edge_tests.cpp.obj: CMakeFiles/project_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/project_tests.dir/tests/edge_tests.cpp.obj"
-	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/project_tests.dir/tests/edge_tests.cpp.obj -MF CMakeFiles\project_tests.dir\tests\edge_tests.cpp.obj.d -o CMakeFiles\project_tests.dir\tests\edge_tests.cpp.obj -c C:\Users\Ian\Desktop\CollegeWork\Final-Project\tests\edge_tests.cpp
+CMakeFiles/project_tests.dir/tests/basic_edge_tests.cpp.obj: CMakeFiles/project_tests.dir/flags.make
+CMakeFiles/project_tests.dir/tests/basic_edge_tests.cpp.obj: CMakeFiles/project_tests.dir/includes_CXX.rsp
+CMakeFiles/project_tests.dir/tests/basic_edge_tests.cpp.obj: C:/Users/Ian/Desktop/CollegeWork/Final-Project/tests/basic_edge_tests.cpp
+CMakeFiles/project_tests.dir/tests/basic_edge_tests.cpp.obj: CMakeFiles/project_tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/project_tests.dir/tests/basic_edge_tests.cpp.obj"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/project_tests.dir/tests/basic_edge_tests.cpp.obj -MF CMakeFiles\project_tests.dir\tests\basic_edge_tests.cpp.obj.d -o CMakeFiles\project_tests.dir\tests\basic_edge_tests.cpp.obj -c C:\Users\Ian\Desktop\CollegeWork\Final-Project\tests\basic_edge_tests.cpp
 
-CMakeFiles/project_tests.dir/tests/edge_tests.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/project_tests.dir/tests/edge_tests.cpp.i"
-	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Ian\Desktop\CollegeWork\Final-Project\tests\edge_tests.cpp > CMakeFiles\project_tests.dir\tests\edge_tests.cpp.i
+CMakeFiles/project_tests.dir/tests/basic_edge_tests.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/project_tests.dir/tests/basic_edge_tests.cpp.i"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Ian\Desktop\CollegeWork\Final-Project\tests\basic_edge_tests.cpp > CMakeFiles\project_tests.dir\tests\basic_edge_tests.cpp.i
 
-CMakeFiles/project_tests.dir/tests/edge_tests.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/project_tests.dir/tests/edge_tests.cpp.s"
-	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Ian\Desktop\CollegeWork\Final-Project\tests\edge_tests.cpp -o CMakeFiles\project_tests.dir\tests\edge_tests.cpp.s
+CMakeFiles/project_tests.dir/tests/basic_edge_tests.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/project_tests.dir/tests/basic_edge_tests.cpp.s"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Ian\Desktop\CollegeWork\Final-Project\tests\basic_edge_tests.cpp -o CMakeFiles\project_tests.dir\tests\basic_edge_tests.cpp.s
+
+CMakeFiles/project_tests.dir/tests/compact_edge_tests.cpp.obj: CMakeFiles/project_tests.dir/flags.make
+CMakeFiles/project_tests.dir/tests/compact_edge_tests.cpp.obj: CMakeFiles/project_tests.dir/includes_CXX.rsp
+CMakeFiles/project_tests.dir/tests/compact_edge_tests.cpp.obj: C:/Users/Ian/Desktop/CollegeWork/Final-Project/tests/compact_edge_tests.cpp
+CMakeFiles/project_tests.dir/tests/compact_edge_tests.cpp.obj: CMakeFiles/project_tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/project_tests.dir/tests/compact_edge_tests.cpp.obj"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/project_tests.dir/tests/compact_edge_tests.cpp.obj -MF CMakeFiles\project_tests.dir\tests\compact_edge_tests.cpp.obj.d -o CMakeFiles\project_tests.dir\tests\compact_edge_tests.cpp.obj -c C:\Users\Ian\Desktop\CollegeWork\Final-Project\tests\compact_edge_tests.cpp
+
+CMakeFiles/project_tests.dir/tests/compact_edge_tests.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/project_tests.dir/tests/compact_edge_tests.cpp.i"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Ian\Desktop\CollegeWork\Final-Project\tests\compact_edge_tests.cpp > CMakeFiles\project_tests.dir\tests\compact_edge_tests.cpp.i
+
+CMakeFiles/project_tests.dir/tests/compact_edge_tests.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/project_tests.dir/tests/compact_edge_tests.cpp.s"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Ian\Desktop\CollegeWork\Final-Project\tests\compact_edge_tests.cpp -o CMakeFiles\project_tests.dir\tests\compact_edge_tests.cpp.s
 
 # Object files for target project_tests
 project_tests_OBJECTS = \
 "CMakeFiles/project_tests.dir/tests/node_tests.cpp.obj" \
-"CMakeFiles/project_tests.dir/tests/edge_tests.cpp.obj"
+"CMakeFiles/project_tests.dir/tests/basic_edge_tests.cpp.obj" \
+"CMakeFiles/project_tests.dir/tests/compact_edge_tests.cpp.obj"
 
 # External object files for target project_tests
 project_tests_EXTERNAL_OBJECTS =
 
 project_tests.exe: CMakeFiles/project_tests.dir/tests/node_tests.cpp.obj
-project_tests.exe: CMakeFiles/project_tests.dir/tests/edge_tests.cpp.obj
+project_tests.exe: CMakeFiles/project_tests.dir/tests/basic_edge_tests.cpp.obj
+project_tests.exe: CMakeFiles/project_tests.dir/tests/compact_edge_tests.cpp.obj
 project_tests.exe: CMakeFiles/project_tests.dir/build.make
 project_tests.exe: libgame_logic.a
 project_tests.exe: lib/libgtest_main.a
@@ -119,7 +136,7 @@ project_tests.exe: lib/libgtest.a
 project_tests.exe: CMakeFiles/project_tests.dir/linkLibs.rsp
 project_tests.exe: CMakeFiles/project_tests.dir/objects1.rsp
 project_tests.exe: CMakeFiles/project_tests.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable project_tests.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable project_tests.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\project_tests.dir\link.txt --verbose=$(VERBOSE)
 	C:\msys64\ucrt64\bin\cmake.exe -D TEST_TARGET=project_tests -D TEST_EXECUTABLE=C:/Users/Ian/Desktop/CollegeWork/Final-Project/build/project_tests.exe -D TEST_EXECUTOR= -D TEST_WORKING_DIR=C:/Users/Ian/Desktop/CollegeWork/Final-Project/build -D TEST_EXTRA_ARGS= -D TEST_PROPERTIES= -D TEST_PREFIX= -D TEST_SUFFIX= -D TEST_FILTER= -D NO_PRETTY_TYPES=FALSE -D NO_PRETTY_VALUES=FALSE -D TEST_LIST=project_tests_TESTS -D CTEST_FILE=C:/Users/Ian/Desktop/CollegeWork/Final-Project/build/project_tests[1]_tests.cmake -D TEST_DISCOVERY_TIMEOUT=5 -D TEST_DISCOVERY_EXTRA_ARGS= -D TEST_XML_OUTPUT_DIR= -P C:/msys64/ucrt64/share/cmake/Modules/GoogleTestAddTests.cmake
 

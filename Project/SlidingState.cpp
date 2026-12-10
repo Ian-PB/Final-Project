@@ -5,13 +5,13 @@ SlidingState::SlidingState(Player& t_player) : PlayerState(t_player)
 
 }
 
-void SlidingState::Update()
+bool SlidingState::CheckForExit()
 {
     // Leave state when not grounded to aerial state
     if (!p.isGrounded)
     {
         p.SwapState(p.aerialState);
-        return;
+        return true;
     }
 
     float currentSpeed = Vector3Length(p.velocity);
@@ -19,14 +19,14 @@ void SlidingState::Update()
     if (IsKeyReleased(KEY_LEFT_SHIFT))
     {
         p.SwapState(p.groundedState);
-        return;
+        return true;
     }
 
     // Swap to crouching state if the speed is low enough
     if (currentSpeed < p.MIN_SLIDE_SPEED && p.OnWalkableSlope())
     {
         p.SwapState(p.crouchingState);
-        return;
+        return true;
     }
 
     // Jump will take you out of the grounded state
@@ -34,8 +34,16 @@ void SlidingState::Update()
     {
         p.isGrounded = false;
         p.SwapState(p.aerialState);
-        return;
+        return true;
     }
+
+    return false;
+}
+
+void SlidingState::Update()
+{
+    if (CheckForExit())
+        return;
 
     float deltaTime = GetFrameTime();
     // Flattened so you dont go in the direction you're facing

@@ -8,13 +8,13 @@ GroundedState::GroundedState(Player& t_player) : PlayerState(t_player)
 {
 }
 
-void GroundedState::Update()
+bool GroundedState::CheckForExit()
 {
     // Leave state when not grounded to aerial state
     if (!p.isGrounded)
     {
-		p.SwapState(p.aerialState);
-        return;
+        p.SwapState(p.aerialState);
+        return true;
     }
 
     // Swap to sliding
@@ -25,12 +25,12 @@ void GroundedState::Update()
         if (currentSpeed > p.MIN_SLIDE_SPEED)
         {
             p.SwapState(p.slidingState);
-            return;
+            return true;
         }
         else // Crouch if not enough speed
         {
             p.SwapState(p.crouchingState);
-            return;
+            return true;
         }
     }
 
@@ -39,8 +39,16 @@ void GroundedState::Update()
     {
         p.isGrounded = false;
         p.SwapState(p.aerialState);
-        return;
+        return true;
     }
+
+    return false;
+}
+
+void GroundedState::Update()
+{
+    if (CheckForExit())
+        return;
 
     float deltaTime = GetFrameTime();
     // Flattened so you dont go in the direction you're facing

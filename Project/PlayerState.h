@@ -11,6 +11,7 @@ public:
 	}
 	virtual ~PlayerState() = default;
 
+	virtual bool CheckForExit() = 0;
 	virtual void Update() = 0;
 
 	virtual void OnLeaveState() {}
