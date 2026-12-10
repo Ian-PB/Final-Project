@@ -74,6 +74,9 @@ public:
 	std::shared_ptr<SlidingState> slidingState;
 	std::shared_ptr<CrouchingState> crouchingState;
 
+	// Testing variable
+	bool jumpRequested = false;
+
 // private:
 	bool InBounds();
 	void Respawn();

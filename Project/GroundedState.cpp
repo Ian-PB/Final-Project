@@ -35,7 +35,7 @@ bool GroundedState::CheckForExit()
     }
 
     // Jump will take you out of the grounded state
-    if (IsKeyDown(KEY_SPACE) && p.jump.CheckJump(p.velocity))
+    if ((IsKeyDown(KEY_SPACE) && p.jump.CheckJump(p.velocity)) || p.jumpRequested)
     {
         p.isGrounded = false;
         p.SwapState(p.aerialState);
