@@ -42,7 +42,7 @@ enum class State
 class Player : public NetworkObject
 {
 public:
-	Player(int t_owner/*, World& t_world*/);
+	Player(int t_owner, World& t_world);
 	void Init();
 
 	void Update();
@@ -162,7 +162,7 @@ public:
  	std::vector<std::shared_ptr<Bullet>> bullets;
 	const int BULLET_AMOUNT = 20;
 
-	//World& WORLD;
+	World& WORLD;
 
 	void CollisionDetection();
 	CapsuleCollider collider;

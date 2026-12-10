@@ -11,7 +11,12 @@ TEST(Basic_EdgeCoverage, GroundedToAerial)
     InitWindow(800, 600, "Unit Testing");
 
     {
-        Player p(0);
+        auto w = std::make_unique<World>();
+        Lighting::Init();
+        Player p(0, *w);
+        std::shared_ptr<MainCamera> camera = std::make_shared<MainCamera>(p.GetPosRef(), 0.8f);
+        camera->SetHeight(p.GetHeight());
+        p.SetCamera(camera);
         p.Init();
 
         EXPECT_EQ(p.GetState(), State::Grounded);
@@ -30,7 +35,12 @@ TEST(Basic_EdgeCoverage, GroundedToCrouching)
     InitWindow(800, 600, "Unit Testing");
 
     {
-        Player p(0);
+        auto w = std::make_unique<World>();
+        Lighting::Init();
+        Player p(0, *w);
+        std::shared_ptr<MainCamera> camera = std::make_shared<MainCamera>(p.GetPosRef(), 0.8f);
+        camera->SetHeight(p.GetHeight());
+        p.SetCamera(camera);
         p.Init();
 
         EXPECT_EQ(p.GetState(), State::Grounded);
@@ -49,7 +59,12 @@ TEST(Basic_EdgeCoverage, GroundedToSliding)
     InitWindow(800, 600, "Unit Testing");
 
     {
-        Player p(0);
+        auto w = std::make_unique<World>();
+        Lighting::Init();
+        Player p(0, *w);
+        std::shared_ptr<MainCamera> camera = std::make_shared<MainCamera>(p.GetPosRef(), 0.8f);
+        camera->SetHeight(p.GetHeight());
+        p.SetCamera(camera);
         p.Init();
 
         EXPECT_EQ(p.GetState(), State::Grounded);
@@ -71,7 +86,12 @@ TEST(Basic_EdgeCoverage, AerialToGrounded)
     InitWindow(800, 600, "Unit Testing");
 
     {
-        Player p(0);
+        auto w = std::make_unique<World>();
+        Lighting::Init();
+        Player p(0, *w);
+        std::shared_ptr<MainCamera> camera = std::make_shared<MainCamera>(p.GetPosRef(), 0.8f);
+        camera->SetHeight(p.GetHeight());
+        p.SetCamera(camera);
         p.Init();
         p.SwapState(p.aerialState);
 
@@ -91,7 +111,12 @@ TEST(Basic_EdgeCoverage, AerialToSliding)
     InitWindow(800, 600, "Unit Testing");
 
     {
-        Player p(0);
+        auto w = std::make_unique<World>();
+        Lighting::Init();
+        Player p(0, *w);
+        std::shared_ptr<MainCamera> camera = std::make_shared<MainCamera>(p.GetPosRef(), 0.8f);
+        camera->SetHeight(p.GetHeight());
+        p.SetCamera(camera);
         p.Init();
         p.SwapState(p.aerialState);
 
@@ -114,7 +139,12 @@ TEST(Basic_EdgeCoverage, CrouchingToGrounded)
     InitWindow(800, 600, "Unit Testing");
 
     {
-        Player p(0);
+        auto w = std::make_unique<World>();
+        Lighting::Init();
+        Player p(0, *w);
+        std::shared_ptr<MainCamera> camera = std::make_shared<MainCamera>(p.GetPosRef(), 0.8f);
+        camera->SetHeight(p.GetHeight());
+        p.SetCamera(camera);
         p.Init();
         p.SwapState(p.crouchingState);
 
@@ -134,7 +164,12 @@ TEST(Basic_EdgeCoverage, CrouchingToAerial)
     InitWindow(800, 600, "Unit Testing");
 
     {
-        Player p(0);
+        auto w = std::make_unique<World>();
+        Lighting::Init();
+        Player p(0, *w);
+        std::shared_ptr<MainCamera> camera = std::make_shared<MainCamera>(p.GetPosRef(), 0.8f);
+        camera->SetHeight(p.GetHeight());
+        p.SetCamera(camera);
         p.Init();
         p.SwapState(p.crouchingState);
 
@@ -154,7 +189,12 @@ TEST(Basic_EdgeCoverage, CrouchingToSliding)
     InitWindow(800, 600, "Unit Testing");
 
     {
-        Player p(0);
+        auto w = std::make_unique<World>();
+        Lighting::Init();
+        Player p(0, *w);
+        std::shared_ptr<MainCamera> camera = std::make_shared<MainCamera>(p.GetPosRef(), 0.8f);
+        camera->SetHeight(p.GetHeight());
+        p.SetCamera(camera);
         p.Init();
         p.SwapState(p.crouchingState);
 
@@ -177,7 +217,12 @@ TEST(Basic_EdgeCoverage, SlidingToGrounded)
     InitWindow(800, 600, "Unit Testing");
 
     {
-        Player p(0);
+        auto w = std::make_unique<World>();
+        Lighting::Init();
+        Player p(0, *w);
+        std::shared_ptr<MainCamera> camera = std::make_shared<MainCamera>(p.GetPosRef(), 0.8f);
+        camera->SetHeight(p.GetHeight());
+        p.SetCamera(camera);
         p.Init();
         p.SwapState(p.slidingState);
 
@@ -197,7 +242,12 @@ TEST(Basic_EdgeCoverage, SlidingToAerial)
     InitWindow(800, 600, "Unit Testing");
 
     {
-        Player p(0);
+        auto w = std::make_unique<World>();
+        Lighting::Init();
+        Player p(0, *w);
+        std::shared_ptr<MainCamera> camera = std::make_shared<MainCamera>(p.GetPosRef(), 0.8f);
+        camera->SetHeight(p.GetHeight());
+        p.SetCamera(camera);
         p.Init();
         p.SwapState(p.slidingState);
 
@@ -217,7 +267,12 @@ TEST(Basic_EdgeCoverage, SlidingToCrouching)
     InitWindow(800, 600, "Unit Testing");
 
     {
-        Player p(0);
+        auto w = std::make_unique<World>();
+        Lighting::Init();
+        Player p(0, *w);
+        std::shared_ptr<MainCamera> camera = std::make_shared<MainCamera>(p.GetPosRef(), 0.8f);
+        camera->SetHeight(p.GetHeight());
+        p.SetCamera(camera);
         p.Init();
         p.SwapState(p.slidingState);
 

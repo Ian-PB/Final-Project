@@ -1268,6 +1268,30 @@ tests/node_tests.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/node_tests.cpp.s
 .PHONY : tests/node_tests.cpp.s
 
+tests/smart_edge_tests.obj: tests/smart_edge_tests.cpp.obj
+.PHONY : tests/smart_edge_tests.obj
+
+# target to build an object file
+tests/smart_edge_tests.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/smart_edge_tests.cpp.obj
+.PHONY : tests/smart_edge_tests.cpp.obj
+
+tests/smart_edge_tests.i: tests/smart_edge_tests.cpp.i
+.PHONY : tests/smart_edge_tests.i
+
+# target to preprocess a source file
+tests/smart_edge_tests.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/smart_edge_tests.cpp.i
+.PHONY : tests/smart_edge_tests.cpp.i
+
+tests/smart_edge_tests.s: tests/smart_edge_tests.cpp.s
+.PHONY : tests/smart_edge_tests.s
+
+# target to generate assembly for a file
+tests/smart_edge_tests.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/smart_edge_tests.cpp.s
+.PHONY : tests/smart_edge_tests.cpp.s
+
 # Help Target
 help:
 	@echo The following are some of the valid targets for this Makefile:
@@ -1412,6 +1436,9 @@ help:
 	@echo ... tests/node_tests.obj
 	@echo ... tests/node_tests.i
 	@echo ... tests/node_tests.s
+	@echo ... tests/smart_edge_tests.obj
+	@echo ... tests/smart_edge_tests.i
+	@echo ... tests/smart_edge_tests.s
 .PHONY : help
 
 

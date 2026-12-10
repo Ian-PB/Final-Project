@@ -62,6 +62,7 @@ add_executable(project_tests
     tests/node_tests.cpp
     tests/basic_edge_tests.cpp
     tests/compact_edge_tests.cpp
+    tests/smart_edge_tests.cpp
     )
 
 target_link_libraries(project_tests PRIVATE

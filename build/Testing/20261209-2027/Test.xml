@@ -19,25 +19,25 @@
 	ProcessorCacheSize="0"
 	NumberOfLogicalCPU="12"
 	NumberOfPhysicalCPU="6"
-	TotalVirtualMemory="32926"
+	TotalVirtualMemory="33960"
 	TotalPhysicalMemory="16312"
 	LogicalProcessorsPerPhysical="2"
 	ProcessorClockFrequency="3593"
 	>
 	<Testing>
-		<StartDateTime>Dec 10 03:02 GMT Standard Time</StartDateTime>
-		<StartTestTime>1796871734</StartTestTime>
+		<StartDateTime>Dec 10 03:42 GMT Standard Time</StartDateTime>
+		<StartTestTime>1796874178</StartTestTime>
 		<TestList>
-			<Test>./Compact_EdgeCoverage.AllEdges</Test>
+			<Test>./Compact_EdgeCoverage.temp</Test>
 		</TestList>
 		<Test Status="passed">
-			<Name>Compact_EdgeCoverage.AllEdges</Name>
+			<Name>Compact_EdgeCoverage.temp</Name>
 			<Path>.</Path>
-			<FullName>./Compact_EdgeCoverage.AllEdges</FullName>
-			<FullCommandLine>C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\project_tests.exe "--gtest_filter=Compact_EdgeCoverage.AllEdges" "--gtest_also_run_disabled_tests"</FullCommandLine>
+			<FullName>./Compact_EdgeCoverage.temp</FullName>
+			<FullCommandLine>C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\project_tests.exe "--gtest_filter=Compact_EdgeCoverage.temp" "--gtest_also_run_disabled_tests"</FullCommandLine>
 			<Results>
 				<NamedMeasurement type="numeric/double" name="Execution Time">
-					<Value>0.409326</Value>
+					<Value>0.603906</Value>
 				</NamedMeasurement>
 				<NamedMeasurement type="numeric/double" name="Processors">
 					<Value>1</Value>
@@ -46,18 +46,18 @@
 					<Value>Completed</Value>
 				</NamedMeasurement>
 				<NamedMeasurement type="text/string" name="Command Line">
-					<Value>C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\project_tests.exe "--gtest_filter=Compact_EdgeCoverage.AllEdges" "--gtest_also_run_disabled_tests"</Value>
+					<Value>C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\project_tests.exe "--gtest_filter=Compact_EdgeCoverage.temp" "--gtest_also_run_disabled_tests"</Value>
 				</NamedMeasurement>
 				<NamedMeasurement type="text/string" name="Environment">
 					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
 				</NamedMeasurement>
 				<Measurement>
-					<Value encoding="base64" compression="gzip">eJyNk11rIjEUhu/nV5zLCquMZSndgS6IVpEVFbVbFkckZs6MWTNJyIfV/fWb6Cgqu23PVcJ58p7PTJwQTBRQEibuapBrWUI7SV8MapP2iUg7aDZWqrQtOccCX6XepF0mCK+PtfyN1KYrx3iWLjNUJi2kLDhaNLZuNL24podrOC1DqAal0VBaTKB3QGDmPZAzblHDE7RlqQi1y+eswLbcoiYFNlqch7uJ5k9nW8CkKqAJ9iARCqjOxjGLjWheP9sCelyuCD/6UWyZlqJE4Vm0dadu4EvNf6UUzWHyMoSDLT5Iuj/sjhLoC2YZ4exPSFmTPWcreGjElXfMic2lLmFF6AZFlkDnefpjNhrDXW/Qfa1V2NQpJbXF7KRQysxxNEnlD/YdNJUak0Yw4JJkHr8riciIlXpfu0Z5wY/kx6hZE+VDXaJSWSb9RtyQFnfW6cB+hrzJ9D+krxT5p6ITlzGZvKvZ6U/Hg9Yvf8AtowjsNBwPG0cpGpM7zvdwpdxhRnGyB+O5BJrf7mPYQTN+jK+oKdWIooLgMQ7QQ3zNTPyI/bq/y/xk+BaGDTLP/Y6aBOIvcEJ6g1YngZFC0RuA7yEK4ws0p4Ivazi/uFwf/8T3J5rP1syAIocoYNd4XHvprHIW3ogBjaVfaK/IROiT/zo7ipiZI7z2Q15LnoXXzfj+K6z2XqCxiP4C+AFkQg==</Value>
+					<Value encoding="base64" compression="gzip">eJyNk21v2jAQgL/nV9zHIo0oVFPVReqkCgpCQ4CArpoIQsa5BA/HtvxCob9+DgQU0MZ6n866597PEycEEzkUhIm7BmRaFtCOk1eD2iR9IpIOmo2VKmlLzjHHN6k3SZcJwptjLX8jtcnKMZ4myxSVSXIpc44WjW0aTWvP5PAstWWZKqQ0GEqLMfQOCMy8BTLGLWp4grYsFKF2+ZLm2JZb1CTH0GKhgvnTWRYwqYpvgT24l8VXunHMYhjMm2dZQI/LFeFHO4ot01IUKDyLtunUFVyP+bdygjlMXodwkMWNgvvD7iiGvmCWEc4+ynI12XO2gocwqqxjTmwmdQErQjco0hg6L9Mfs9EY7nqD7lujwqZOKaktpqcIhUwdRxNX9lK+g6ZSYxyWAlyS1ON3BREpsVLvG5coz/mR/D9q1kT5VHVUKsukv4Qr0uLOOl2ynyGvKv0H6TtF/qnsxKVMxjdjdvrT8eD5l1dwyygCOy3Hw8ZRisZkjvM9XETuMKM42YPxXAytb/cR7KAVPUYX1JRqRFFB8BiV0EN0yUz8iv2Z32R+Mnwvlw0yy/x9mhiiL3BCeoPnTgwjhaI3AD9DFMY3aE4N13s4e9TPp+bi5xTMZ2tmQJFDNrBrPJ6+dFY5C+/EgMbCH7WPzEQ5L/99dhQxNUd47Ze9ljwtvVvR/VdY7X2AcBH8AbJMZMs=</Value>
 				</Measurement>
 			</Results>
 		</Test>
-		<EndDateTime>Dec 10 03:02 GMT Standard Time</EndDateTime>
-		<EndTestTime>1796871734</EndTestTime>
+		<EndDateTime>Dec 10 03:42 GMT Standard Time</EndDateTime>
+		<EndTestTime>1796874179</EndTestTime>
 		<ElapsedMinutes>0</ElapsedMinutes>
 	</Testing>
 </Site>

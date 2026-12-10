@@ -271,18 +271,18 @@ CMakeFiles/game_logic.dir/clean:
 
 # All Build rule for target.
 CMakeFiles/project_tests.dir/all: CMakeFiles/game_logic.dir/all
-CMakeFiles/project_tests.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all
 CMakeFiles/project_tests.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
+CMakeFiles/project_tests.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all
 CMakeFiles/project_tests.dir/all: _deps/raylib-build/raylib/CMakeFiles/raylib.dir/all
 CMakeFiles/project_tests.dir/all: _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=68,69,70,71 "Built target project_tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=68,69,70,71,72 "Built target project_tests"
 .PHONY : CMakeFiles/project_tests.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/project_tests.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles 74
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles 75
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/project_tests.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles 0
 .PHONY : CMakeFiles/project_tests.dir/rule
@@ -294,7 +294,7 @@ project_tests: CMakeFiles/project_tests.dir/rule
 # codegen rule for target.
 CMakeFiles/project_tests.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=68,69,70,71 "Finished codegen for target project_tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=68,69,70,71,72 "Finished codegen for target project_tests"
 .PHONY : CMakeFiles/project_tests.dir/codegen
 
 # clean rule for target.
@@ -438,7 +438,7 @@ _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/clean:
 _deps/raylib-build/raylib/CMakeFiles/raylib.dir/all: _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/all
 	$(MAKE) $(MAKESILENT) -f _deps\raylib-build\raylib\CMakeFiles\raylib.dir\build.make _deps/raylib-build/raylib/CMakeFiles/raylib.dir/depend
 	$(MAKE) $(MAKESILENT) -f _deps\raylib-build\raylib\CMakeFiles\raylib.dir\build.make _deps/raylib-build/raylib/CMakeFiles/raylib.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=72,73,74,75,76,77,78 "Built target raylib"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=73,74,75,76,77,78,79 "Built target raylib"
 .PHONY : _deps/raylib-build/raylib/CMakeFiles/raylib.dir/all
 
 # Build rule for subdir invocation for target.
@@ -455,7 +455,7 @@ raylib: _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rule
 # codegen rule for target.
 _deps/raylib-build/raylib/CMakeFiles/raylib.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f _deps\raylib-build\raylib\CMakeFiles\raylib.dir\build.make _deps/raylib-build/raylib/CMakeFiles/raylib.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=72,73,74,75,76,77,78 "Finished codegen for target raylib"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=73,74,75,76,77,78,79 "Finished codegen for target raylib"
 .PHONY : _deps/raylib-build/raylib/CMakeFiles/raylib.dir/codegen
 
 # clean rule for target.
@@ -502,7 +502,7 @@ _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/clean:
 _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/all:
 	$(MAKE) $(MAKESILENT) -f _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\update_mappings.dir\build.make _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/depend
 	$(MAKE) $(MAKESILENT) -f _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\update_mappings.dir\build.make _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=79 "Built target update_mappings"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=80 "Built target update_mappings"
 .PHONY : _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/all
 
 # Build rule for subdir invocation for target.
@@ -519,7 +519,7 @@ update_mappings: _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_m
 # codegen rule for target.
 _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\update_mappings.dir\build.make _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=79 "Finished codegen for target update_mappings"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\CMakeFiles --progress-num=80 "Finished codegen for target update_mappings"
 .PHONY : _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/codegen
 
 # clean rule for target.

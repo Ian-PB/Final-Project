@@ -44,31 +44,31 @@ void AerialState::Update()
 
     float deltaTime = GetFrameTime();
     // Flattened so you dont go in the direction you're facing
-    //float yaw = p.camera->GetYaw();
-    //Vector3 flatForward = { sinf(yaw), 0.0f, cosf(yaw) };
-    //Vector3 right = { cosf(yaw), 0.0f, -sinf(yaw) };
+    float yaw = p.camera->GetYaw();
+    Vector3 flatForward = { sinf(yaw), 0.0f, cosf(yaw) };
+    Vector3 right = { cosf(yaw), 0.0f, -sinf(yaw) };
 
     // Make speed not based off FPS
     float speed = p.moveSpeed * deltaTime;
 
     // Move Forward or Backward
-    //if (IsKeyDown(KEY_W) || IsKeyDown(KEY_UP))
-    //{
-    //    p.velocity += Vector3Scale(flatForward, speed);
-    //}
-    //else if (IsKeyDown(KEY_S) || IsKeyDown(KEY_DOWN))
-    //{
-    //    p.velocity -= Vector3Scale(flatForward, speed);
-    //}
-    //// Move Left or Right
-    //if (IsKeyDown(KEY_A) || IsKeyDown(KEY_LEFT))
-    //{
-    //    p.velocity += Vector3Scale(right, speed);
-    //}
-    //else if (IsKeyDown(KEY_D) || IsKeyDown(KEY_RIGHT))
-    //{
-    //    p.velocity -= Vector3Scale(right, speed);
-    //}
+    if (IsKeyDown(KEY_W) || IsKeyDown(KEY_UP))
+    {
+        p.velocity += Vector3Scale(flatForward, speed);
+    }
+    else if (IsKeyDown(KEY_S) || IsKeyDown(KEY_DOWN))
+    {
+        p.velocity -= Vector3Scale(flatForward, speed);
+    }
+    // Move Left or Right
+    if (IsKeyDown(KEY_A) || IsKeyDown(KEY_LEFT))
+    {
+        p.velocity += Vector3Scale(right, speed);
+    }
+    else if (IsKeyDown(KEY_D) || IsKeyDown(KEY_RIGHT))
+    {
+        p.velocity -= Vector3Scale(right, speed);
+    }
     // Only possible with multiple jumps
     if (IsKeyPressed(KEY_SPACE))
     {
