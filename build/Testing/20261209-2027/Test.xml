@@ -19,31 +19,25 @@
 	ProcessorCacheSize="0"
 	NumberOfLogicalCPU="12"
 	NumberOfPhysicalCPU="6"
-	TotalVirtualMemory="33332"
+	TotalVirtualMemory="34373"
 	TotalPhysicalMemory="16312"
 	LogicalProcessorsPerPhysical="2"
 	ProcessorClockFrequency="3593"
 	>
 	<Testing>
-		<StartDateTime>Dec 10 01:34 GMT Standard Time</StartDateTime>
-		<StartTestTime>1796866462</StartTestTime>
+		<StartDateTime>Dec 10 01:46 GMT Standard Time</StartDateTime>
+		<StartTestTime>1796867163</StartTestTime>
 		<TestList>
 			<Test>./Player.VisitAllStates</Test>
 		</TestList>
-		<Test Status="failed">
+		<Test Status="passed">
 			<Name>Player.VisitAllStates</Name>
 			<Path>.</Path>
 			<FullName>./Player.VisitAllStates</FullName>
 			<FullCommandLine>C:\Users\Ian\Desktop\CollegeWork\Final-Project\build\project_tests.exe "--gtest_filter=Player.VisitAllStates" "--gtest_also_run_disabled_tests"</FullCommandLine>
 			<Results>
-				<NamedMeasurement type="text/string" name="Exit Code">
-					<Value>SEGFAULT</Value>
-				</NamedMeasurement>
-				<NamedMeasurement type="text/string" name="Exit Value">
-					<Value>3221225477</Value>
-				</NamedMeasurement>
 				<NamedMeasurement type="numeric/double" name="Execution Time">
-					<Value>0.499647</Value>
+					<Value>0.432055</Value>
 				</NamedMeasurement>
 				<NamedMeasurement type="numeric/double" name="Processors">
 					<Value>1</Value>
@@ -58,12 +52,12 @@
 					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
 				</NamedMeasurement>
 				<Measurement>
-					<Value encoding="base64" compression="gzip">eJylVm1v4jgQ/t5fMR9BWmgIe4iLtCdlCWTRsYCSlLYqqDLBob46cWQ7XTjtj98JJLyJFvbOEpKNn3k8z8x4HC9LEpYsISYsqVQhkiKGjjW9U1SqaZ8kU4eqVy3SaUdwTpf0XsjXaY8lhNfGUvxDQz2dZ4wvps8LmqrpUoglp5oqXVMyPFhON8t89pwfVQ/Dm6HQ1AJ3A4EAdyBiXFMJX2DMyZrK+oQppm3OfU3Q8ubpy27MwCscb4DemOaOF3OVMU3rN0+13ZiBy8Wc8O0+Td6YFElME8RSXcvSE/Ah59aVmyfw7oawGbN33OsPeyML+gnTjHD2b+6cJGvO5tCqG8UuWupIyBjmJHylycICp+v/HYzGUHEHvftqAfOzNBVS00XJEItFxqmyiv18/AUyFJJa9XwAF2SB8EpMkgXRQq6rx1C+5FvkZah6ISkedQgVqWYCc36C1HSlM5ljr0GeePoOEpVSftXpJFswYX3I6fT98cB+xAl9YyEFViYHwSoLQ6pUlHG+hiNmh6kUMwwKcRY0/jQNWEHDaBtHKD+UlCYFCNpGDmoZxxgPU4wF/SFmwuiPPNkgogirUVlgfIIS4g5sx4JRShN3ABhDmigUqErBhxp2Foflc2ASiizRFnw2zANkwbwow5PXJsljeFxpE9QhZL4aTvpO34aOkHjCBnlGMEVoAXRpT0ikdoMHaLRaBgTsdtzp01vf75onZ8jcUVw26826URK0Gka93T5CugN/sJ0jcgd8YwQ6S5QZp4zjjd2LnNijfSBQq8auRRefNv9HWRLqK0I6HI8CKOv9LFtucQJTZR4OiJyHYOMj7is87kNsN+iYt127c5UBFnrQG3nfT1oK1OCeJU2zetCazssMug/Bnde14KnvQGOGLXlz0rnAQKWxasBP8Npu+2vbbuO0ATFLY5Kq6jt0Do1IxnUp4IN4+99sp+vtDLEw0AawLeV3qcjvRUNzBj1Jltsm/3umTezwUiwliUvL63xt7kVetPMGeYKL/jAnOnyBt63OeRZFeBXOhp0l4NnfodIZ31X/L9Fkw+SeMpUKis6g8rft3b55LtXmpcox2yv8Ycm4nv34bA/G3+xz9dMbDYO9O5HAPJ7lM83PsOTr9GVn6T/6QRfvQf6tkr/CDpN4R/Ghs/7Tp805kc0LIk3DWJl//PYNSfULyE0qt8k7T940Yc70PlBfRzsKLPmYFrZinmsAfKaIPs3bL5HVMuA=</Value>
+					<Value encoding="base64" compression="gzip">eJyNk21rIkEMx9/vp8hLhVNWKaW30AOpp8iJitqWw5Uy7mZ1ztnJMg9W79PfjK6yCu01r2bIL8k/k8zUSsnlGnLGZa0OmaIcnqL4WaPS8YDJuIt6a6iIn0gIXOMrqW3c45KJxkTRH0xMvLJcpPFbioWO10RrgQa1aWiVVK7x8epPb75UM0mCERmMoH9EYO48kHFhUMEjTAQ7oGq+cM1NR4iZYS4yWDxebAnTUngLzDHUCy/P2nKDzWDRuNgS+oJWTJz8KHdckcxROhZNwxY3cDXnSUqwgOnzCI62/EDeYNQbRzCQ3HAm+F8vTrGD4Cu4b4al10WajFQOK5ZsUaYRdH/Ofs3HE6j1h73XeonNbFGQMpieM+SUWoE6Kv3efoBKSGHU9AaCWOrwWs5kygypQ/0aFWtxIv+P6g0rXKkqSoXh5GZ+QxrcG6s8+xXyRukHpOsUxZeqM5tyij7N2R3MJsPOb3fAHU8Q+Hk4DtY2SVDrzApxgKvMXa4LN2HQjoug9b0dwh5a4UN4Rc0ShShLCB5CD92H18zUjdgt9KfMC8d3P2ygLHPbqCMIv8EZ6Q873QjGBcr+ENwbotSuQX1uuNrDJaK6PpWQhKw0EdyF7Qo5dq8XLOYbrqFgRw1gNnhaf7KmsAbemQaFOe18PS79K7ovtE8QU32CN24FNiRSH90K23ewOrgEzWXwDzzLYm4=</Value>
 				</Measurement>
 			</Results>
 		</Test>
-		<EndDateTime>Dec 10 01:34 GMT Standard Time</EndDateTime>
-		<EndTestTime>1796866463</EndTestTime>
+		<EndDateTime>Dec 10 01:46 GMT Standard Time</EndDateTime>
+		<EndTestTime>1796867164</EndTestTime>
 		<ElapsedMinutes>0</ElapsedMinutes>
 	</Testing>
 </Site>

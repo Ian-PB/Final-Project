@@ -9,7 +9,8 @@ TEST(Player, VisitAllStates) {
 
     {
         Player p(0);
-        p.SwapState(p.groundedState);
+        p.Init();
+
         EXPECT_EQ(p.GetState(), State::Grounded);
     }
 
