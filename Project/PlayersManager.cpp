@@ -20,7 +20,7 @@ std::shared_ptr<Player> PlayersManager::GetPlayerByOwner(int t_owner)
 std::shared_ptr<Player> PlayersManager::AddPlayer(int t_owner)
 {
     // Create the player
-    std::shared_ptr<Player> newPlayer = std::make_shared<Player>(t_owner, *world);
+    std::shared_ptr<Player> newPlayer = std::make_shared<Player>(t_owner/*, *world*/);
     newPlayer->Init();
 
     // Set spawn position

@@ -1,0 +1,3 @@
+C:/Users/Ian/Desktop/CollegeWork/Final-Project/build/_deps/raylib-subbuild/CMakeFiles/raylib-populate.dir
+C:/Users/Ian/Desktop/CollegeWork/Final-Project/build/_deps/raylib-subbuild/CMakeFiles/edit_cache.dir
+C:/Users/Ian/Desktop/CollegeWork/Final-Project/build/_deps/raylib-subbuild/CMakeFiles/rebuild_cache.dir

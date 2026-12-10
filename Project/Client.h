@@ -16,6 +16,8 @@
 #include <vector>
 #include <memory>
 #include <ws2def.h>
+#include <winsock2.h>
+#include <ws2tcpip.h>
 
 #undef PlaySound
 #undef CloseWindow

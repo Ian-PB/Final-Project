@@ -29,10 +29,20 @@ class AerialState;
 class SlidingState;
 class CrouchingState;
 
+
+enum class State
+{
+	None = -1,
+	Grounded,
+	Aerial,
+	Sliding,
+	Crouching
+};
+
 class Player : public NetworkObject
 {
 public:
-	Player(int t_owner, World& t_world);
+	Player(int t_owner/*, World& t_world*/);
 	void Init();
 
 	void Update();
@@ -54,6 +64,15 @@ public:
 	virtual void SetOwner(bool t_b) override;
 
 	void TakeDamage(int t_amount);
+
+	// States
+	State GetState();
+	void SwapState(std::shared_ptr<PlayerState> t_newState);
+	std::shared_ptr<PlayerState> state;
+	std::shared_ptr<GroundedState> groundedState;
+	std::shared_ptr<AerialState> aerialState;
+	std::shared_ptr<SlidingState> slidingState;
+	std::shared_ptr<CrouchingState> crouchingState;
 
 private:
 	bool InBounds();
@@ -79,13 +98,6 @@ private:
 	void UpdateOccupiedChunks();
 	std::vector<Chunk*> occupiedChunks;
 
-	// States
-	void SwapState(std::shared_ptr<PlayerState> t_newState);
-	std::shared_ptr<PlayerState> state;
-	std::shared_ptr<GroundedState> groundedState;
-	std::shared_ptr<AerialState> aerialState;
-	std::shared_ptr<SlidingState> slidingState;
-	std::shared_ptr<CrouchingState> crouchingState;
 
 	// Jumping
 	struct JumpInfo
@@ -150,7 +162,7 @@ private:
  	std::vector<std::shared_ptr<Bullet>> bullets;
 	const int BULLET_AMOUNT = 20;
 
-	World& WORLD;
+	//World& WORLD;
 
 	void CollisionDetection();
 	CapsuleCollider collider;

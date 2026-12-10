@@ -13,6 +13,7 @@ C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\CylinderBuildingBlock.cpp
 C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\CylinderCollider.cpp;C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\x64\Debug\CylinderCollider.obj
 C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\game.cpp;C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\x64\Debug\game.obj
 C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\GroundedState.cpp;C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\x64\Debug\GroundedState.obj
+C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\Health.cpp;C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\x64\Debug\Health.obj
 C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\Lighting.cpp;C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\x64\Debug\Lighting.obj
 C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\main.cpp;C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\x64\Debug\main.obj
 C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\MainCamera.cpp;C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\x64\Debug\MainCamera.obj
@@ -25,6 +26,7 @@ C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\Particle.cpp;C:\Users\Ian
 C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\ParticleSpawner.cpp;C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\x64\Debug\ParticleSpawner.obj
 C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\PauseMenu.cpp;C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\x64\Debug\PauseMenu.obj
 C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\Player.cpp;C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\x64\Debug\Player.obj
+C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\PlayersManager.cpp;C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\x64\Debug\PlayersManager.obj
 C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\Server.cpp;C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\x64\Debug\Server.obj
 C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\SlidingState.cpp;C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\x64\Debug\SlidingState.obj
 C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\SphereBuildingBlock.cpp;C:\Users\Ian\Desktop\CollegeWork\Final-Project\Project\x64\Debug\SphereBuildingBlock.obj

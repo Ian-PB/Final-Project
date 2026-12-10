@@ -78,7 +78,7 @@ private:
 	int amountOfThreads = 0;
 	std::vector<std::thread> workers;
 
-	static const int MAX_CHUNKS_UPDATED_PER_FRAME = 9;
+	inline static constexpr int MAX_CHUNKS_UPDATED_PER_FRAME = 9;
 	std::queue<int> chunksThatNeedWork;
 	std::queue<int> chunksNeedingNewModel;
 	std::mutex jobMutex;					// Protects the ongoing queue

@@ -10,7 +10,7 @@
 const Vector3 Player::UP = { 0.0f, 1.0f, 0.0f };
 const Vector3 Player::DOWN = { 0.0f, -1.0f, 0.0f };
 
-Player::Player(int t_owner, World& t_world) : NetworkObject(t_owner), health(t_owner), WORLD(t_world), light(Lighting::CreateLight(WHITE))
+Player::Player(int t_owner/*, World& t_world*/ ) : NetworkObject(t_owner), health(t_owner), /*WORLD(t_world),*/ light(Lighting::CreateLight(WHITE))
 {
     position = collider.GetPos();
     shootRayCollision.distance = 9999.0f;
@@ -27,10 +27,10 @@ Player::Player(int t_owner, World& t_world) : NetworkObject(t_owner), health(t_o
 
     aboveCheckRay.direction = UP;
 
-    for (int i = 0; i < BULLET_AMOUNT; i++)
-    {
-        bullets.push_back(std::make_shared<Bullet>(t_owner, WORLD));
-    }
+    //for (int i = 0; i < BULLET_AMOUNT; i++)
+    //{
+    //    bullets.push_back(std::make_shared<Bullet>(t_owner, WORLD));
+    //}
 }
 
 void Player::Init()
@@ -292,6 +292,21 @@ void Player::TakeDamage(int t_amount)
     health.TakeDamage(t_amount);
 }
 
+State Player::GetState()
+{
+    if (state == groundedState)
+        return State::Grounded;
+    else if (state == aerialState)
+        return State::Aerial;
+    else if (state == crouchingState)
+        return State::Crouching;
+    else if (state == slidingState)
+        return State::Sliding;
+
+    // Shouldnt reach
+    return State::None;
+}
+
 bool Player::InBounds()
 {
 
@@ -301,11 +316,11 @@ bool Player::InBounds()
         return false;
     }
 
-    Vector3 worldDimensions = WORLD.GetSizeDimensions();
-    if (position.x > worldDimensions.x + 10.0f || position.y > worldDimensions.y + 10.0f || position.z > worldDimensions.z + 10.0f)
-    {
-        return false;
-    }
+    //Vector3 worldDimensions = WORLD.GetSizeDimensions();
+    //if (position.x > worldDimensions.x + 10.0f || position.y > worldDimensions.y + 10.0f || position.z > worldDimensions.z + 10.0f)
+    //{
+    //    return false;
+    //}
 
     return true;
 }
@@ -313,8 +328,8 @@ bool Player::InBounds()
 void Player::Respawn()
 {
     health.Reset();
-    Vector3 worldDimensions = WORLD.GetSizeDimensions();
-    position = Vector3Scale(worldDimensions, 0.5f);
+    // Vector3 worldDimensions = WORLD.GetSizeDimensions();
+    // position = Vector3Scale(worldDimensions, 0.5f);
     UpdatePositions();
 }
 
@@ -459,7 +474,7 @@ void Player::UpdateOccupiedChunks()
 
     // Save chunks that are occupied
     occupiedChunks.clear();
-    occupiedChunks = WORLD.GetChunksInBounds(bounds);
+    // occupiedChunks = WORLD.GetChunksInBounds(bounds);
 }
 
 void Player::SwapState(std::shared_ptr<PlayerState> t_newState)
@@ -516,86 +531,86 @@ void Player::FreeFly()
 
 void Player::ShootRay()
 {
-    Vector2 screenCenter =
-    {
-        GetScreenWidth() / 2.0f,
-        GetScreenHeight() / 2.0f
-    };
-    // Use screenCenter instead of the mouse pos because the mouse is locked
-    shootRay = GetScreenToWorldRay(screenCenter, camera->GetCameraRef());
+    //Vector2 screenCenter =
+    //{
+    //    GetScreenWidth() / 2.0f,
+    //    GetScreenHeight() / 2.0f
+    //};
+    //// Use screenCenter instead of the mouse pos because the mouse is locked
+    //shootRay = GetScreenToWorldRay(screenCenter, camera->GetCameraRef());
 
-    bool hitFound = false;
-    shootRayCollision.hit = false;
-    shootRayCollision.distance = 9999.0f;
-    shootRayStart = camera->GetPos();
+    //bool hitFound = false;
+    //shootRayCollision.hit = false;
+    //shootRayCollision.distance = 9999.0f;
+    //shootRayStart = camera->GetPos();
 
-    // Get the chunks array from world
-    Vector3 worldDimensions = WORLD.GetDimensions();
-    std::vector<Vector3> hitPositions;
+    //// Get the chunks array from world
+    //Vector3 worldDimensions = WORLD.GetDimensions();
+    //std::vector<Vector3> hitPositions;
 
-    for (int x = 0; x < worldDimensions.x; x++)
-    {
-        for (int y = 0; y < worldDimensions.y; y++)
-        {
-            for (int z = 0; z < worldDimensions.z; z++)
-            {
-                const Chunk& chunk = WORLD.GetChunk(x, y, z);
-                // Get chunks transform position
-                Matrix transform = MatrixTranslate(
-                    chunk.GetPosition().x,
-                    chunk.GetPosition().y,
-                    chunk.GetPosition().z
-                );
+    //for (int x = 0; x < worldDimensions.x; x++)
+    //{
+    //    for (int y = 0; y < worldDimensions.y; y++)
+    //    {
+    //        for (int z = 0; z < worldDimensions.z; z++)
+    //        {
+    //            const Chunk& chunk = WORLD.GetChunk(x, y, z);
+    //            // Get chunks transform position
+    //            Matrix transform = MatrixTranslate(
+    //                chunk.GetPosition().x,
+    //                chunk.GetPosition().y,
+    //                chunk.GetPosition().z
+    //            );
 
-                RayCollision meshCollision = GetRayCollisionMesh(shootRay, chunk.GetMesh(), transform);
+    //            RayCollision meshCollision = GetRayCollisionMesh(shootRay, chunk.GetMesh(), transform);
 
-                // Check if in range and hit
-                if (meshCollision.hit && (meshCollision.distance < shootRayCollision.distance))
-                {
-                    shootRayCollision.hit = true;
-                    // Add to hit positions
-                    hitPositions.push_back(meshCollision.point);
-                    hitFound = true;
-                }
-            }
-        }
-    }
+    //            // Check if in range and hit
+    //            if (meshCollision.hit && (meshCollision.distance < shootRayCollision.distance))
+    //            {
+    //                shootRayCollision.hit = true;
+    //                // Add to hit positions
+    //                hitPositions.push_back(meshCollision.point);
+    //                hitFound = true;
+    //            }
+    //        }
+    //    }
+    //}
 
-    // No hit was found
-    if (!hitFound)
-        return;
+    //// No hit was found
+    //if (!hitFound)
+    //    return;
 
-    hasShot = true;
+    //hasShot = true;
 
-    // Find which point is the closest
-    float closestHitDist = 9999.0f;
-    Vector3 closestHit = shootRayStart; // Set to the same point until changed
-    for (Vector3 hitPos : hitPositions)
-    {
-        float dist = Vector3Distance(shootRayStart, hitPos);
-        if (Vector3Distance(shootRayStart, hitPos) < closestHitDist)
-        {
-            closestHit = hitPos;
-            closestHitDist = dist;
-        }
-    }
+    //// Find which point is the closest
+    //float closestHitDist = 9999.0f;
+    //Vector3 closestHit = shootRayStart; // Set to the same point until changed
+    //for (Vector3 hitPos : hitPositions)
+    //{
+    //    float dist = Vector3Distance(shootRayStart, hitPos);
+    //    if (Vector3Distance(shootRayStart, hitPos) < closestHitDist)
+    //    {
+    //        closestHit = hitPos;
+    //        closestHitDist = dist;
+    //    }
+    //}
 
-    shootRayCollision.point = closestHit;
+    //shootRayCollision.point = closestHit;
 
-    Point* p = nullptr;
-    Color particleColor = WHITE;
-    if (WORLD.GetChunkFromWorldPos(shootRayCollision.point).TryGetPointAtPos(shootRayCollision.point, p))
-    {
-        particleColor = p->color;
-    }
-    testParticles->Spawn(shootRayCollision.point, particleColor);
+    //Point* p = nullptr;
+    //Color particleColor = WHITE;
+    //if (WORLD.GetChunkFromWorldPos(shootRayCollision.point).TryGetPointAtPos(shootRayCollision.point, p))
+    //{
+    //    particleColor = p->color;
+    //}
+    //testParticles->Spawn(shootRayCollision.point, particleColor);
 
-    EditAtPos(shootRayCollision.point);
+    //EditAtPos(shootRayCollision.point);
 }
 
 void Player::EditAtPos(Vector3 t_pos)
 {
-    WORLD.EditSphere(t_pos, rayRadius, breaking);
+    // WORLD.EditSphere(t_pos, rayRadius, breaking);
 }
 
 void Player::Shoot()

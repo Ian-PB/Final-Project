@@ -27,6 +27,6 @@ public:
 private:
 	// Reference to all lights
 	static std::vector<Light> lights;
-	static const int MAX_LIGHTS = 50;
+	inline static constexpr int MAX_LIGHTS = 50;
 };
 

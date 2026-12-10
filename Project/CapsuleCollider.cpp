@@ -1,6 +1,7 @@
 #include "CapsuleCollider.h"
 #include <raymath.h>
 #include <algorithm>
+#include <cfloat>
 
 void CapsuleCollider::Setup(float t_height, float t_radius, Vector3 t_position)
 {

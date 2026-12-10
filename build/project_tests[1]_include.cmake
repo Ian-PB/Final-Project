@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/Ian/Desktop/CollegeWork/Final-Project/build/project_tests[1]_tests.cmake")
+  include("C:/Users/Ian/Desktop/CollegeWork/Final-Project/build/project_tests[1]_tests.cmake")
+else()
+  add_test(project_tests_NOT_BUILT project_tests_NOT_BUILT)
+endif()
