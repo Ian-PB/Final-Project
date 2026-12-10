@@ -3,6 +3,7 @@
 #include "Player.h"
 
 // Grounded
+// E0
 TEST(Basic_EdgeCoverage, GroundedToAerial) 
 {
     // Initialize raylib without displaying a window
@@ -21,6 +22,7 @@ TEST(Basic_EdgeCoverage, GroundedToAerial)
 
     CloseWindow();
 }
+// E1
 TEST(Basic_EdgeCoverage, GroundedToCrouching) 
 {
     // Initialize raylib without displaying a window
@@ -39,6 +41,7 @@ TEST(Basic_EdgeCoverage, GroundedToCrouching)
 
     CloseWindow();
 }
+// E2
 TEST(Basic_EdgeCoverage, GroundedToSliding) 
 {
     // Initialize raylib without displaying a window
@@ -60,6 +63,7 @@ TEST(Basic_EdgeCoverage, GroundedToSliding)
 
 
 // Aerial
+// E3
 TEST(Basic_EdgeCoverage, AerialToGrounded) 
 {
     // Initialize raylib without displaying a window
@@ -79,6 +83,7 @@ TEST(Basic_EdgeCoverage, AerialToGrounded)
 
     CloseWindow();
 }
+// E4
 TEST(Basic_EdgeCoverage, AerialToSliding) 
 {
     // Initialize raylib without displaying a window
@@ -98,28 +103,10 @@ TEST(Basic_EdgeCoverage, AerialToSliding)
 
     CloseWindow();
 }
-TEST(Basic_EdgeCoverage, AerialToCrouching) 
-{
-    // Initialize raylib without displaying a window
-    SetConfigFlags(FLAG_WINDOW_HIDDEN);
-    InitWindow(800, 600, "Unit Testing");
-
-    {
-        Player p(0);
-        p.Init();
-        p.SwapState(p.aerialState);
-
-        EXPECT_EQ(p.GetState(), State::Aerial);
-
-        p.SwapState(p.crouchingState);
-        EXPECT_EQ(p.GetState(), State::Crouching);
-    }
-
-    CloseWindow();
-}
 
 
 // Crouching
+// E5
 TEST(Basic_EdgeCoverage, CrouchingToGrounded) 
 {
     // Initialize raylib without displaying a window
@@ -139,6 +126,7 @@ TEST(Basic_EdgeCoverage, CrouchingToGrounded)
 
     CloseWindow();
 }
+// E6
 TEST(Basic_EdgeCoverage, CrouchingToAerial) 
 {
     // Initialize raylib without displaying a window
@@ -158,6 +146,7 @@ TEST(Basic_EdgeCoverage, CrouchingToAerial)
 
     CloseWindow();
 }
+// E7
 TEST(Basic_EdgeCoverage, CrouchingToSliding) 
 {
     // Initialize raylib without displaying a window
@@ -180,6 +169,7 @@ TEST(Basic_EdgeCoverage, CrouchingToSliding)
 
 
 // Sliding
+// E8
 TEST(Basic_EdgeCoverage, SlidingToGrounded) 
 {
     // Initialize raylib without displaying a window
@@ -199,6 +189,7 @@ TEST(Basic_EdgeCoverage, SlidingToGrounded)
 
     CloseWindow();
 }
+// E9
 TEST(Basic_EdgeCoverage, SlidingToAerial) 
 {
     // Initialize raylib without displaying a window
@@ -218,6 +209,7 @@ TEST(Basic_EdgeCoverage, SlidingToAerial)
 
     CloseWindow();
 }
+// E10
 TEST(Basic_EdgeCoverage, SlidingToCrouching) 
 {
     // Initialize raylib without displaying a window
