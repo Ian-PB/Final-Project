@@ -2,7 +2,7 @@
 #include "raylib.h"
 #include "Player.h"
 
-TEST(Smart_EdgeCoverage, temp) 
+TEST(Smart_EdgeCoverage, AllEdgesSmart) 
 {
     // Initialize raylib without displaying a window
     SetConfigFlags(FLAG_WINDOW_HIDDEN);

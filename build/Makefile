@@ -1268,6 +1268,30 @@ tests/node_tests.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/node_tests.cpp.s
 .PHONY : tests/node_tests.cpp.s
 
+tests/prime_path_tests.obj: tests/prime_path_tests.cpp.obj
+.PHONY : tests/prime_path_tests.obj
+
+# target to build an object file
+tests/prime_path_tests.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/prime_path_tests.cpp.obj
+.PHONY : tests/prime_path_tests.cpp.obj
+
+tests/prime_path_tests.i: tests/prime_path_tests.cpp.i
+.PHONY : tests/prime_path_tests.i
+
+# target to preprocess a source file
+tests/prime_path_tests.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/prime_path_tests.cpp.i
+.PHONY : tests/prime_path_tests.cpp.i
+
+tests/prime_path_tests.s: tests/prime_path_tests.cpp.s
+.PHONY : tests/prime_path_tests.s
+
+# target to generate assembly for a file
+tests/prime_path_tests.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\project_tests.dir\build.make CMakeFiles/project_tests.dir/tests/prime_path_tests.cpp.s
+.PHONY : tests/prime_path_tests.cpp.s
+
 tests/smart_edge_tests.obj: tests/smart_edge_tests.cpp.obj
 .PHONY : tests/smart_edge_tests.obj
 
@@ -1436,6 +1460,9 @@ help:
 	@echo ... tests/node_tests.obj
 	@echo ... tests/node_tests.i
 	@echo ... tests/node_tests.s
+	@echo ... tests/prime_path_tests.obj
+	@echo ... tests/prime_path_tests.i
+	@echo ... tests/prime_path_tests.s
 	@echo ... tests/smart_edge_tests.obj
 	@echo ... tests/smart_edge_tests.i
 	@echo ... tests/smart_edge_tests.s
