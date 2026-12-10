@@ -76,6 +76,10 @@ public:
 
 	// Testing variable
 	bool jumpRequested = false;
+	bool crouchHeld = false;
+	bool instantGroundHit = false;
+	bool walkableSlope = false;
+	float currentSpeed = 0.0f;
 
 // private:
 	bool InBounds();
@@ -116,6 +120,7 @@ public:
 	Ray groundCheckRays[GROUND_CHECK_RAYS_AMOUNT];
 	Vector3 groundCheckRaysOffsets[GROUND_CHECK_RAYS_AMOUNT];
 	bool isGrounded = false;
+	bool hitGround = false;
 	float rayHeightDist;
 	const float RAY_EXTENTION = 0.1f;
 	Vector3 groundNormal = { 0.0f, 1.0f, 0.0f };

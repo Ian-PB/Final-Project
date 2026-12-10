@@ -380,6 +380,8 @@ void Player::UpdatePositions()
 
 void Player::Movement()
 {
+    currentSpeed = Vector3Length(velocity);
+
     if (freeFly)
         FreeFly();
     else

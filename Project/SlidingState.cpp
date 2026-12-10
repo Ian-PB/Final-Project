@@ -14,16 +14,15 @@ bool SlidingState::CheckForExit()
         return true;
     }
 
-    float currentSpeed = Vector3Length(p.velocity);
     // If the slide key is released then swap to grounded
-    if (IsKeyReleased(KEY_LEFT_SHIFT))
+    if (IsKeyReleased(KEY_LEFT_SHIFT) || !p.crouchHeld)
     {
         p.SwapState(p.groundedState);
         return true;
     }
 
     // Swap to crouching state if the speed is low enough
-    if (currentSpeed < p.MIN_SLIDE_SPEED && p.OnWalkableSlope())
+    if (p.currentSpeed < p.MIN_SLIDE_SPEED && (p.OnWalkableSlope() || p.walkableSlope))
     {
         p.SwapState(p.crouchingState);
         return true;
@@ -102,8 +101,7 @@ void SlidingState::Update()
 
 void SlidingState::OnEnterState()
 {
-    float currentSpeed = Vector3Length(p.velocity);
-    float boostedSpeed = currentSpeed * p.slideBoost;
+    float boostedSpeed = p.currentSpeed * p.slideBoost;
 
     p.velocity = Vector3Scale(Vector3Normalize(p.velocity), boostedSpeed);
 

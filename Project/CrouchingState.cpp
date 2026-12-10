@@ -7,13 +7,13 @@ CrouchingState::CrouchingState(Player& t_player) : PlayerState(t_player)
 bool CrouchingState::CheckForExit()
 {
     // Released crouch key
-    if (IsKeyReleased(KEY_LEFT_SHIFT))
+    if (IsKeyReleased(KEY_LEFT_SHIFT) || !p.crouchHeld)
     {
         p.SwapState(p.groundedState);
         return true;
     }
     // If not on a walkable slope then make player slide
-    if (!p.OnWalkableSlope())
+    if (!p.OnWalkableSlope() || !p.walkableSlope)
     {
         p.SwapState(p.slidingState);
         return true;
@@ -27,6 +27,7 @@ bool CrouchingState::CheckForExit()
     // Jump will take you out of the grounded state
     if ((IsKeyDown(KEY_SPACE) || p.jumpRequested) && p.jump.CheckJump(p.velocity))
     {
+        p.jumpRequested = false;
         p.isGrounded = false;
         p.SwapState(p.aerialState);
         return true;

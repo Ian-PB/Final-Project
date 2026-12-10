@@ -18,11 +18,10 @@ bool GroundedState::CheckForExit()
     }
 
     // Swap to sliding
-    float currentSpeed = Vector3Length(p.velocity);
-    if (IsKeyDown(KEY_LEFT_SHIFT))
+    if (IsKeyDown(KEY_LEFT_SHIFT) || p.crouchHeld)
     {
         // Slide if enough speed
-        if (currentSpeed > p.MIN_SLIDE_SPEED)
+        if (p.currentSpeed > p.MIN_SLIDE_SPEED)
         {
             p.SwapState(p.slidingState);
             return true;
@@ -37,6 +36,7 @@ bool GroundedState::CheckForExit()
     // Jump will take you out of the grounded state
     if ((IsKeyDown(KEY_SPACE) || p.jumpRequested) && p.jump.CheckJump(p.velocity))
     {
+        p.jumpRequested = false;
         p.isGrounded = false;
         p.SwapState(p.aerialState);
         return true;

@@ -9,11 +9,10 @@ AerialState::AerialState(Player& t_player) : PlayerState(t_player)
 
 bool AerialState::CheckForExit()
 {
-    if (hitGround)
+    if (p.hitGround)
     {
         // Allow for straight change into sliding instead
-        float currentSpeed = Vector3Length(p.velocity);
-        if (IsKeyDown(KEY_LEFT_SHIFT) && currentSpeed > p.MIN_SLIDE_SPEED)
+        if ((IsKeyDown(KEY_LEFT_SHIFT) || p.crouchHeld) && p.currentSpeed > p.MIN_SLIDE_SPEED)
         {
             p.SwapState(p.slidingState);
             return true;
@@ -32,10 +31,10 @@ bool AerialState::CheckForExit()
 void AerialState::Update()
 {
     // Leave state when not grounded to aerial state
-    if (p.isGrounded && !hitGround)
+    if (p.isGrounded && !p.hitGround)
     {
         p.velocity.y = 0.0f;
-        hitGround = true;
+        p.hitGround = true;
         timer = 0.0f;
     }
 
@@ -92,12 +91,15 @@ void AerialState::Update()
 
 void AerialState::OnEnterState()
 {
-    hitGround = false;
+    p.hitGround = false;
     timer = 0.0f;
 }
 
 bool AerialState::HitGroundTimer()
 {
+    if (p.instantGroundHit)
+        return true;
+
     if (timer >= TIME_TILL_STATE_CHANGE)
     {
         return true;
