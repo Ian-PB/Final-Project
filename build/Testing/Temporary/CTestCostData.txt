@@ -5,7 +5,7 @@ Player.CrouchingNode 1 0.371832
 Player.SlidingNode 1 0.457896
 NodeCoverage.AerialNode 5 0.399911
 NodeCoverage.CrouchingNode 5 0.370809
-NodeCoverage.GroundedNode 5 0.374952
+NodeCoverage.GroundedNode 6 0.382048
 NodeCoverage.SlidingNode 5 0.36529
 EdgeCoverage.GroundedToAerial 5 0.382266
 EdgeCoverageGrounded.GroundedToAerial 1 0.459584
@@ -41,4 +41,5 @@ Basic_EdgeCoverage.GroundedToSliding 1 0.352717
 Basic_EdgeCoverage.SlidingToAerial 1 0.349061
 Basic_EdgeCoverage.SlidingToCrouching 1 0.447434
 Basic_EdgeCoverage.SlidingToGrounded 1 0.376713
+NodeCoverage.AllNodes 1 0.410369
 ---
