@@ -36,6 +36,12 @@ TEST(Prime_Path_Coverage, PrimeCoverage)
         EXPECT_EQ(p.GetState(), State::Sliding);
         p.isGrounded = true;
 
+        // E10: Sliding -> Crouching via currentSpeed < MIN_SLIDE_SPEED && OnWalkableSlope()
+        p.walkableSlope = true;
+        p.currentSpeed = -9999;
+        p.state->CheckForExit();
+        EXPECT_EQ(p.GetState(), State::Crouching);
+
         // E5: Crouching -> Grounded via crouch released
         p.crouchHeld = false;
         p.state->CheckForExit();
